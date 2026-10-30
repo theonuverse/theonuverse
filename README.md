@@ -28,10 +28,18 @@ Currently that means learning Rust, and making Linux software run where it wasn'
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/theonuverse/bionilux"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=theonuverse&repo=bionilux&title_color=00E0C6&icon_color=00E0C6&text_color=C9D1D9&bg_color=0B1F2A&border_color=0090D0&border_radius=10&description_lines_count=2" /></a>
-  <a href="https://github.com/theonuverse/sol3data"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=theonuverse&repo=sol3data&title_color=00E0C6&icon_color=00E0C6&text_color=C9D1D9&bg_color=0B1F2A&border_color=0090D0&border_radius=10&description_lines_count=2" /></a>
-  <a href="https://github.com/theonuverse/minara"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=theonuverse&repo=minara&title_color=00E0C6&icon_color=00E0C6&text_color=C9D1D9&bg_color=0B1F2A&border_color=0090D0&border_radius=10&description_lines_count=2" /></a>
-  <a href="https://github.com/theonuverse/asmo"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=theonuverse&repo=asmo&title_color=00E0C6&icon_color=00E0C6&text_color=C9D1D9&bg_color=0B1F2A&border_color=0090D0&border_radius=10&description_lines_count=2" /></a>
+  <a href="https://github.com/theonuverse/bionilux">
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=theonuverse&repo=bionilux&title_color=00E0C6&icon_color=00E0C6&text_color=C9D1D9&bg_color=0B1F2A&border_color=0090D0&border_radius=10&description_lines_count=2" alt="bionilux repo card" />
+  </a>
+  <a href="https://github.com/theonuverse/sol3data">
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=theonuverse&repo=sol3data&title_color=00E0C6&icon_color=00E0C6&text_color=C9D1D9&bg_color=0B1F2A&border_color=0090D0&border_radius=10&description_lines_count=2" alt="sol3data repo card" />
+  </a>
+  <a href="https://github.com/theonuverse/minara">
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=theonuverse&repo=minara&title_color=00E0C6&icon_color=00E0C6&text_color=C9D1D9&bg_color=0B1F2A&border_color=0090D0&border_radius=10&description_lines_count=2" alt="minara repo card" />
+  </a>
+  <a href="https://github.com/theonuverse/asmo">
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=theonuverse&repo=asmo&title_color=00E0C6&icon_color=00E0C6&text_color=C9D1D9&bg_color=0B1F2A&border_color=0090D0&border_radius=10&description_lines_count=2" alt="asmo repo card" />
+  </a>
 </p>
 
 ## 🛠️ Also in my toolbox
