@@ -45,6 +45,5 @@ Currently that means learning Rust, and making Linux software run where it wasn'
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white)
 ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0090D0,100:00E0C6&height=100&section=footer" width="100%" />
